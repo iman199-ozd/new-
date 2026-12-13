@@ -1,11 +1,11 @@
 #Инструкция для воспроизводимого запуска (с нуля):
 
-1. Активируйте виртуальное окружение:
-   - Windows: .venv\Scripts\activate
-   - macOS/Linux: source .venv/bin/activate
+1. Активация виртуального окружения:
+   - Windows: .venv\Scripts\Activate
+   - macOS/Linux: source .venv/bin/Activate
 
-2. Установить зависимости:
+2. Установка зависимостей:
    pip install -r requirements.tx
 
-3. Запустить:
+3. Запуск кода:
    python main.py
