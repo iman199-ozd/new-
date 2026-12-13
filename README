@@ -1,0 +1,11 @@
+#Как запустить:
+
+1. Активируйте виртуальное окружение:
+   - Windows CMD: .venv\Scripts\activate
+   - macOS/Linux: source .venv/bin/activate
+
+2. Установить зависимости:
+   pip install -r requirements.tx
+
+3. Запустить:
+   python main.py
